@@ -1,0 +1,18 @@
+========== CAMPUS LOST & FOUND SYSTEM ==========
+1. Report a lost item
+2. Report a found item
+3. Search items
+4. Smart match suggestions
+5. Claim a found item
+6. Display report
+0. Exit
+Enter choice: 4
+
+--- SMART MATCH SUGGESTIONS ---
+Possible match: Lost ID 1001 (Blue_Bottle) <-> Found ID 1002 (Blue_Bottle)
+
+--- CAMPUS ITEM REPORT ---
+1001 | Blue_Bottle        | LOST       | Library_Block
+1002 | Blue_Bottle        | FOUND      | Library_Block
+
+Total records: 2 | Lost: 1 | Found: 1 | Claimed: 0
